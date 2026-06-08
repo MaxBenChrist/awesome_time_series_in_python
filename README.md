@@ -58,6 +58,8 @@ The following list is by no means exhaustive, feel free to edit the list (will p
 | [tsmoothie](https://github.com/cerlymarco/tsmoothie) | A python library for time-series smoothing and outlier detection in a vectorized way|
 
 
+| [TWZRD Agent Intel](https://intel.twzrd.xyz) | On-chain behavioral time series scoring for AI agent wallets. Anomaly detection for agent transaction patterns (wash trading, recency, payer diversity). MCP endpoint at `https://intel.twzrd.xyz/mcp`. |
+
 ## Examples or singular models
 
 | Project Name | Description |
