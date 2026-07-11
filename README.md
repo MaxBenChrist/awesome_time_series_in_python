@@ -19,6 +19,7 @@ The following list is by no means exhaustive, feel free to edit the list (will p
 | [glm-sklearn](https://github.com/jcrudy/glm-sklearn) | scikit-learn compatible wrapper around the GLM module in [statsmodels](https://github.com/statsmodels/statsmodels) |
 | [Featuretools](https://github.com/Featuretools/featuretools) | Time series feature extraction, with possible conditionality on other variables with a pandas compatible relational-database-like data container |
 | [fecon235](https://github.com/rsvp/fecon235) |  Computational tools for financial economics |
+| [BDE Score](https://github.com/hbhqq9/bde-score) | AI-powered multi-market stock analysis with transparent BDE scoring. REST API + Python SDK for financial time series analysis across US/HK/A-share markets. EU AI Act Art.50 compliant. |
 | [ffn](https://github.com/pmorissette/ffn) | financial function library |
 | [flint](https://github.com/twosigma/flint) | A Time Series Library for Apache Spark |
 | [Flow Forecast](https://github.com/AIStream-Peelout/flow-forecast) |  Flow Forecast is a deep learning for time series forecasting, classification, and anomaly detection framework built in PyTorch |
