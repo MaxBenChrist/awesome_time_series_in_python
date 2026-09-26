@@ -34,6 +34,7 @@ The following list is by no means exhaustive, feel free to edit the list (will p
 | [pyDSE](https://github.com/blue-yonder/pydse) |  ARMA models for Dynamic System Estimation |
 | [pyFTS](https://pyfts.github.io/pyFTS) | Fuzzy set rule-based models for time series forecasting, including multi-step, point, interval and probabilistic forecasting |
 | [PyFlux](https://github.com/RJT1990/pyflux) | Classical time series forecasting models |
+| [PySAD](https://github.com/selimfirat/pysad) | Anomaly detection on streaming (multivariate) time series with online detectors, evaluators and calibrators |
 | [pysf](https://github.com/alan-turing-institute/pysf) | A scikit-learn compatible machine learning library for supervised/panel forecasting |
 | [pyramid](https://github.com/tgsmith61591/pyramid) | port of R's auto.arima method to Python |
 | [pytorch-forecasting](https://github.com/jdb78/pytorch-forecasting) | A time series forecasting library using PyTorch with various state-of-the-art network architectures. |
