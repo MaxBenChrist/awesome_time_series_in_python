@@ -13,6 +13,7 @@ The following list is by no means exhaustive, feel free to edit the list (will p
 | [Arrow](https://github.com/crsmithdev/arrow) | A sensible, human-friendly approach to creating, manipulating, formatting and converting dates, times, and timestamps |
 | [bta-lib](https://github.com/mementum/bta-lib) | Technical Analysis library in pandas for backtesting algotrading and quantitative analysis |
 | [cesium](https://github.com/cesium-ml/cesium) | Time series platform with feature extraction aiming for non uniformly sampled signals |
+| [conicfolio](https://github.com/Anagatam/conicfolio) | Stateless cloud API & Apache-2.0 Python SDK for calibrated 9-decile time-series and exogenous forecasting (Krama), robust econometrics (Sankhya), and 18-industry optimization (Parama) with SHA-256 verification receipts |
 | [Darts](https://github.com/unit8co/darts) | A library making it very easy to produce forecasts using a wide range of models, from ARIMA to deep learning. Also does ensembling, model selection and more. | 
 | [ETNA](https://github.com/tinkoff-ai/etna-ts) | A python library for time series forecasting and analysis with temporal data structure always in mind. Includes a variety of predictive models with unified interface along with EDA and validation methods|
 | [GENDIS](https://github.com/IBCNServices/GENDIS) | Shapelet discovery by genetic algorithms | 
